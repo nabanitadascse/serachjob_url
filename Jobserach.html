@@ -1,0 +1,113 @@
+<HTML>
+ <TITLE>
+  
+MY WEBPAGE
+ </TITLE>
+ 	<HEAD>
+ 		<h3>
+ 			<I>
+ 				<Center>
+					<marquee  loop="-1" scrollamount="2" width="100%"><font color="#CC66CC"
+					<font color="#CC66CC">Welcome to Job serching webpage</font></marquee>
+ 
+
+                               </Center>
+		      </I>
+             </h3>
+    </HEAD>
+<body bgcolor="#CCCCFF">
+<script type="text/javascript">
+		var d = new Date();
+		var time = d.getHours();
+if (time < 11.59)
+   {
+  document.write("<b><i><center>Good Morning...Have A Nice day!!!</center></i></b>");
+  }
+	else if (time>11.59 && time<16.59)
+  {
+  document.write("<b><i><center>Good Afternoon...</center></i></b>");
+  }
+	else if (time>16.59 && time<21.59)
+  {
+  document.write("<b><i><center>Good Evening!!!</center></i></b>");
+  }
+	else
+  {
+  document.write("<b><i><center>Good Night!!!</center></i></b>");
+  }
+</script>
+
+	 <script language="javascript">
+ 	var today = new Date();
+
+ </script>
+	<marquee behavior="scroll" bgcolor="pink" loop="-1" width="100%">
+   <i>
+   <font color="blue">
+        Today's date is : 
+   <strong>
+         <span id="time"></span>
+   </strong>           
+   </font>
+
+</script>
+
+<script language="javascript">
+var d=new Date();
+theDay=d.getDay();
+document.getElementById('time').innerHTML=today;
+ </script>
+
+   </i>
+</marquee> 
+
+ 
+<body onload="message()">
+
+<ul>
+ <li><a href="https://www.kforce.com/find-work/search-jobs/#/?t=&l=%5B%5D" target="_blank" rel="noopener noreferrer">KFORCE</a><br></li>
+ <li><a href="https://drive.google.com/file/d/1h8Z3B847j6Q44RRcMHpBdWHQri0ltuQ9/view?usp=sharing">Math</a> </li>
+ <li><a href="http:>Day and Month</a></li>
+ <li><a href="https:">Story Time</a> </li>
+ <li><a href="https:">Season</a> </li>
+ <li><a href="https:">Festivals</a> </li> 
+ <li><a href="https:">General Knowledge</a> </li>
+<ul>
+
+<center>
+<script type="text/javascript">
+//You will receive a different greeting based
+//on what day it is. Note that Sunday=0,
+//Monday=1, Tuesday=2, etc.
+var d=new Date();
+theDay=d.getDay();
+switch (theDay)
+{
+case 1:
+  document.write("Its Monday...Full Busy day...");
+  break;
+case 2:
+  document.write("<b><i>It's Tuesday...Another Busy day</b></i>");
+  break;
+case 3:
+  document.write("Boring Wednesday...");
+  break;
+case 4:
+  document.write("It's Thrusday...I'm looking forward to this weekend");
+  break;
+case 5:
+  document.write("Finally Friday...");
+  break;
+case 6:
+  document.write("Super Saturday...my cleanup day");
+  break;
+case 0:
+  document.write("Sleepy Sunday...");
+  break;
+}
+</script>
+</center>
+
+
+</body>
+</html>
